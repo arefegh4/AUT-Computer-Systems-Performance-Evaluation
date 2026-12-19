@@ -2,14 +2,14 @@
 
 Homework and the final project for Computer Systems Performance Evaluation, Department of Computer Engineering, Amirkabir University of Technology (Tehran Polytechnic).
 
-These are the sheets from the second semester of 1402–1403 (Spring 2024).
+The question sheets are from the second semester of 1402–1403 (Spring 2024). I was a teaching assistant for the course in Spring 2025.
 
 | | |
 | --- | --- |
 | Course | Computer Systems Performance Evaluation |
 | University | Amirkabir University of Technology |
-| Term | Spring 2024 |
-| Teaching assistant | [Arefe Gholami](https://github.com/arefegh4) — [arefegh@aut.ac.ir](mailto:arefegh@aut.ac.ir) |
+| Question sheets | Spring 2024 |
+| Teaching assistant | Spring 2025, [Arefe Gholami](https://github.com/arefegh4) — [arefegh@aut.ac.ir](mailto:arefegh@aut.ac.ir) |
 
 ## Contents
 
